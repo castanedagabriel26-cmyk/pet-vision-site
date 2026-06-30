@@ -1,0 +1,26 @@
+{
+  "summary": "Full E2E smoke of Pawthos site. Backend (products, recommend, orders) and full frontend flow (home -> shop -> product 3D -> add to cart -> drawer qty -> checkout -> order confirmation) all pass. Recommender modal returns 3 cards. Chatbot streams via SSE successfully.",
+  "tested_scope": ["frontend", "backend", "integration"],
+  "passed": [
+    "GET /api/products returns 8 products (200)",
+    "GET /api/products/p1 returns 200; unknown id returns 404",
+    "POST /api/orders accepts {items[product_id,quantity],full_name,email,address,city,zip_code,country,total} and returns order with id (200)",
+    "POST /api/recommend accepts {pet_type,pet_size,pet_age,activity_level,needs} returns {summary, recommendations[3]} in ~5s",
+    "Home loads with 3D canvas + hero copy 'Objects worth wagging for.' + 'Enter the boutique' + 'Curate for my pet' CTAs visible",
+    "Shop page renders 8 product cards; shop-cat-toys filter -> 2 cards; shop-pet-dog filter -> 1 card",
+    "Product detail /product/p1 renders [data-testid=product-3d-viewer] and add-to-cart-btn",
+    "Add to basket opens cart-drawer, subtotal $68.00; cart-increase updates subtotal to $136.00",
+    "Checkout: shipping form -> payment form -> place-order navigates to /order/{id}, order-confirmation + order-id (F19C3D85) visible",
+    "Recommender quiz: 5 steps (dog/medium/adult/high/play) -> reco-results with 3 reco-pick cards",
+    "Chatbot: chatbot-window opens, message sent, SSE streaming visible (window text grew 220 -> 809 chars with detailed treats advice)"
+  ],
+  "failed": [
+    {"area": "platform_overlay", "issue": "Emergent 'Made with Emergent' badge (#emergent-badge) intercepts pointer events for chatbot-toggle in bottom-right corner during automated clicks", "evidence": "Playwright: '<a id=\"emergent-badge\"> intercepts pointer events' on chatbot-toggle click. Real users can still click the visible portion; force-click/remove-overlay confirms chatbot works.", "priority": "LOW"}
+  ],
+  "action_items": [
+    "Optional: nudge chatbot-toggle button slightly (e.g., bottom-24 right-6) so it sits above the Emergent badge to avoid overlap for real users on production preview."
+  ],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}
