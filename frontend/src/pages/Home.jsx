@@ -28,7 +28,7 @@ export default function Home() {
               Objects worth<br />wagging for.
             </h1>
             <p className="mt-8 text-base text-[var(--text-muted)] max-w-md font-light leading-relaxed">
-              Pawthos curates heirloom-grade pet objects — hand-thrown ceramics, vegetable-tanned leather, and felted wool — for companions who deserve the considered life.
+              HappyTail Co. curates heirloom-grade pet objects — hand-thrown ceramics, vegetable-tanned leather, and felted wool — for companions who deserve the considered life.
             </p>
             <div className="mt-10 flex flex-wrap items-center gap-4">
               <Link to="/shop" className="btn-primary px-8 py-4 text-sm tracking-wider uppercase flex items-center gap-2" data-testid="hero-shop-btn">

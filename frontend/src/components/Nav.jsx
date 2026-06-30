@@ -21,7 +21,7 @@ export default function Nav() {
       <header className="glass fixed top-0 left-0 right-0 z-40">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-16 h-[72px] flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2" data-testid="nav-logo">
-            <span className="font-serif text-2xl tracking-tight" style={{ color: "var(--primary)" }}>Pawthos</span>
+            <span className="font-serif text-2xl tracking-tight" style={{ color: "var(--primary)" }}>HappyTail Co.</span>
             <span className="label-eyebrow hidden sm:block">Premium Pet Boutique</span>
           </Link>
 

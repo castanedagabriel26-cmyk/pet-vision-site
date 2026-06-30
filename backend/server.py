@@ -17,7 +17,7 @@ client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 EMERGENT_LLM_KEY = os.environ.get('EMERGENT_LLM_KEY')
 
-app = FastAPI(title="Pawthos API")
+app = FastAPI(title="HappyTail Co. API")
 api_router = APIRouter(prefix="/api")
 
 # ---------------- Models ----------------
@@ -114,7 +114,7 @@ async def get_order(order_id: str):
 
 # ---------------- Chatbot (SSE streaming) ----------------
 PET_SYS_PROMPT = (
-    "You are Pawthos Concierge, a calm, expert AI assistant for a premium pet boutique. "
+    "You are HappyTail Co. Concierge, a calm, expert AI assistant for a premium pet boutique. "
     "Give warm, concise, practical pet care advice (nutrition, grooming, behavior, health flags). "
     "When relevant, gently mention our product categories: collars, beds, bowls, toys, grooming, luxury carriers. "
     "Keep responses under 120 words unless asked for detail. Never diagnose serious illness — recommend a vet."
@@ -222,7 +222,7 @@ async def recommend(req: RecommendRequest):
 # ---------------- Misc ----------------
 @api_router.get("/")
 async def root():
-    return {"message": "Pawthos API ready"}
+    return {"message": "HappyTail Co. API ready"}
 
 app.include_router(api_router)
 app.add_middleware(

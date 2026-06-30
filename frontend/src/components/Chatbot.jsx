@@ -12,7 +12,7 @@ export default function Chatbot() {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [messages, setMessages] = useState([
-    { role: "assistant", content: "Hello — I'm your Pawthos Concierge. Ask me anything about caring for your companion." },
+    { role: "assistant", content: "Hello — I'm your HappyTail Co. Concierge. Ask me anything about caring for your companion." },
   ]);
   const [streaming, setStreaming] = useState(false);
   const sessionId = useRef("sess-" + Math.random().toString(36).slice(2));
@@ -48,15 +48,15 @@ export default function Chatbot() {
     <>
       <button
         onClick={() => setOpen((v) => !v)}
-        className="fixed bottom-6 right-6 z-40 h-14 w-14 rounded-full btn-primary shadow-2xl flex items-center justify-center hover:scale-105 transition-transform"
+        className="fixed bottom-24 right-6 z-40 h-14 w-14 rounded-full btn-primary shadow-2xl flex items-center justify-center hover:scale-105 transition-transform"
         data-testid="chatbot-toggle"
-        aria-label="Open Pawthos Concierge"
+        aria-label="Open HappyTail Concierge"
       >
         {open ? <X size={22} /> : <MessageCircle size={22} />}
       </button>
 
       <div
-        className={`fixed bottom-24 right-6 z-40 w-[92vw] sm:w-[400px] h-[560px] glass shadow-2xl rounded-lg flex flex-col transition-all duration-300 origin-bottom-right ${
+        className={`fixed bottom-44 right-6 z-40 w-[92vw] sm:w-[400px] h-[560px] glass shadow-2xl rounded-lg flex flex-col transition-all duration-300 origin-bottom-right ${
           open ? "scale-100 opacity-100" : "scale-95 opacity-0 pointer-events-none"
         }`}
         data-testid="chatbot-window"
