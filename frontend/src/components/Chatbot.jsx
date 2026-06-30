@@ -12,7 +12,7 @@ export default function Chatbot() {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [messages, setMessages] = useState([
-    { role: "assistant", content: "Hello — I'm your HappyTail Co. Concierge. Ask me anything about caring for your companion." },
+    { role: "assistant", content: "Hello — I'm your HappyTail Concierge. Ask me anything about caring for your companion." },
   ]);
   const [streaming, setStreaming] = useState(false);
   const sessionId = useRef("sess-" + Math.random().toString(36).slice(2));

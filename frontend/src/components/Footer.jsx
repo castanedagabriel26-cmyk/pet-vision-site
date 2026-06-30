@@ -9,7 +9,7 @@ export default function Footer() {
             Made with quiet<br />devotion.
           </h3>
           <p className="mt-6 text-sm text-[var(--text-muted)] max-w-md">
-            HappyTail Co. curates heirloom-grade objects for the animals we share our lives with. Sustainable materials, hand-finished, and slow-made.
+            HappyTail curates heirloom-grade objects for the animals we share our lives with. Sustainable materials, hand-finished, and slow-made.
           </p>
         </div>
 
@@ -38,7 +38,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-[var(--border)] py-6 text-center text-xs text-[var(--text-muted)]">
-        © {new Date().getFullYear()} HappyTail Co. Boutique. All rights reserved.
+        © {new Date().getFullYear()} HappyTail Boutique. All rights reserved.
       </div>
     </footer>
   );
