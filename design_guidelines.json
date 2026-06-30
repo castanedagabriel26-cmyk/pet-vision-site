@@ -1,0 +1,105 @@
+{
+  "theme": "Light",
+  "archetype": "Archetype 1 (Organic & Earthy) mixed with Archetype 5 (Luxury)",
+  "concept": "Warm Luxury Pet Boutique. Moving away from sterile e-commerce to a highly tactile, organic, and cinematic shopping experience.",
+  "colors": {
+    "background": "#F9F8F6",
+    "surface": "#EFEBE4",
+    "surface_glass": "rgba(249, 248, 246, 0.75)",
+    "primary": "#2A4D3E",
+    "primary_hover": "#1E382D",
+    "primary_foreground": "#FFFFFF",
+    "accent": "#C86A4C",
+    "accent_hover": "#B35A3F",
+    "accent_foreground": "#FFFFFF",
+    "text_main": "#1C1C1C",
+    "text_muted": "#5C5A56",
+    "border": "#E2DCD0"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Cormorant Garamond, serif",
+      "hierarchy": {
+        "h1": "text-5xl sm:text-6xl tracking-tighter leading-none font-medium",
+        "h2": "text-3xl sm:text-4xl tracking-tight leading-tight",
+        "h3": "text-xl sm:text-2xl tracking-tight"
+      },
+      "usage": "Use for hero text, section headers, and product titles to establish an editorial, high-end feel."
+    },
+    "body": {
+      "font_family": "Outfit, sans-serif",
+      "hierarchy": {
+        "base": "text-base leading-relaxed font-light",
+        "small": "text-sm leading-normal font-light"
+      },
+      "usage": "Clean, highly legible geometric sans for descriptions, forms, and general UI."
+    },
+    "labels_and_accents": {
+      "font_family": "Outfit, sans-serif",
+      "styling": "text-xs uppercase tracking-[0.2em] font-medium text-[#5C5A56]"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous Spacing Philosophy. Value the negative space. Use 2-3x more spacing than default.",
+    "container_padding": "px-6 md:px-12 lg:px-24 py-16 md:py-32",
+    "grid_system": "Bento Grid Protocol (Mode A) for marketing sections. Use asymmetrical grids (e.g., col-span-8 next to col-span-4).",
+    "product_grid": "Clean, structured CSS grid with wide gaps (gap-8 or gap-12). Align items to the top."
+  },
+  "three_d_art_direction": {
+    "libraries": "@react-three/fiber, @react-three/drei",
+    "scene_setup": "Transparent backgrounds. Use <Environment preset='studio'> or 'city' for realistic high-end reflections.",
+    "materials": "Strictly hyper-realistic PBR materials. Matte leather, unglazed ceramic, natural woven canvas, and brushed brass. Absolutely NO glossy plastic or low-poly flat shading.",
+    "lighting": "Soft editorial studio lighting. Gentle ambient light mixed with directional lighting to create soft, diffuse shadows.",
+    "hero_animation": "Slow, cinematic floating objects (ceramic bowl, brass-buckled collar, rope toy) using <Float> from Drei. Smooth auto-rotate.",
+    "interactive_viewer": "Invisible UI container. Model must blend seamlessly into the page background. Floating minimalist glassmorphism toolbar for rotate/zoom/color-swap.",
+    "performance": "Wrap 3D components in React <Suspense> with an elegant ASCII or minimalist CSS loader."
+  },
+  "components": {
+    "navigation": "Crystal Glassmorphism. Sticky fixed header with backdrop-blur-xl bg-[#F9F8F6]/75. Include a 1px solid border-b border-[#E2DCD0].",
+    "buttons": "Solid, sharp rectangles or very subtle rounding (rounded-md). Background #2A4D3E, text #FFFFFF. Transition on hover to #1E382D.",
+    "product_cards": "Cardless design. Render the product image on a #EFEBE4 background. No borders, no drop shadows. On hover, the image scales up slightly (scale-105) within an overflow-hidden container.",
+    "ai_chatbot_widget": "Floating bottom-right button. Instead of a generic chat icon, use a minimalist geometric dog/cat silhouette. Chat window uses glassmorphism and subtle drop-shadow-xl.",
+    "ai_recommender_quiz": "Step-by-step full-screen takeover or large modal. Smooth Framer Motion slide transitions. Large, tactile selectable cards for quiz options (e.g., 'Dog' vs 'Cat').",
+    "checkout_drawer": "Slide-in drawer from the right. Clean white background. Clear summary of items. Minimalist form fields using customized Shadcn inputs (flat borders)."
+  },
+  "motion_and_interaction": {
+    "scrolling": "Integrate 'lenis' for smooth momentum scrolling to make the site feel premium.",
+    "hover_states": "Subtle and refined. Use 'transition-all duration-300 ease-out'. Text color must explicitly change on hover.",
+    "page_transitions": "Fade in elements on scroll using Framer Motion (e.g., initial={opacity: 0, y: 20} whileInView={opacity: 1, y: 0})."
+  },
+  "image_urls": [
+    {
+      "category": "hero_lifestyle",
+      "url": "https://images.unsplash.com/photo-1760452824452-f731d397a704?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBwZXQlMjBsaWZlc3R5bGV8ZW58MHx8fHwxNzgyNzk5NjE0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Fluffy orange cat on mint green armchair - Luxury lifestyle"
+    },
+    {
+      "category": "lifestyle_secondary",
+      "url": "https://images.unsplash.com/photo-1766211698040-d473603745fc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBwZXQlMjBsaWZlc3R5bGV8ZW58MHx8fHwxNzgyNzk5NjE0fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Woman walking small dog outside modern building"
+    },
+    {
+      "category": "product_bowl",
+      "url": "https://images.unsplash.com/photo-1591946559594-8c6d3b7391eb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwZG9nJTIwYm93bHxlbnwwfHx8fDE3ODI3OTk2MTR8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Dog sitting next to premium bowl"
+    },
+    {
+      "category": "product_collar",
+      "url": "https://images.unsplash.com/photo-1731461299138-6d46089024ec?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHxkZXNpZ25lciUyMGRvZyUyMGNvbGxhcnxlbnwwfHx8fDE3ODI3OTk2MTR8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Small dog wearing a sweater and luxury collar"
+    }
+  ],
+  "accessibility_and_testing": {
+    "contrast": "Ensure all text against the warm sand/bone white backgrounds meets APCA standards. If text is placed over images, use a subtle gradient overlay.",
+    "testing_attributes": "All interactive elements (buttons, inputs, 3D viewer toggles, cart icons) MUST include 'data-testid' in kebab-case."
+  },
+  "instructions_to_main_agent": [
+    "CRITICAL: Do NOT use standard Shadcn cards for the main marketing/product layouts. Use raw HTML/Tailwind for bento grids and asymmetric layouts.",
+    "Use Shadcn ONLY for complex logic components (Forms, Dialogs, Select, Drawer) but heavily strip their default Vercel-like styling to match the #EFEBE4 surface and #E2DCD0 borders.",
+    "Build the 3D features using @react-three/fiber and @react-three/drei. Implement an auto-rotating hero scene, and a distinct interactive viewer for the PDP.",
+    "Do NOT use any purple or violet gradients. Stick to the earthy/luxury color palette.",
+    "Implement the AI chatbot and Recommender Quiz with smooth Framer Motion transitions.",
+    "The e-commerce flow must include a functional cart drawer and a multi-step mock checkout.",
+    "Install standard icons using lucide-react, but keep them minimal."
+  ]
+}
